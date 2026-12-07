@@ -38,6 +38,6 @@ The CPU and REF kernels build exp(-ζ r²) in a non-orthorhombic cell as a produ
 
 Regtest input: the current master stops with "Hartree energy is an abnormal value (NaN/Inf)"; with the PR the SCF converges in 5 steps (total energy -21.000155665269 Ha, CP2K run time 1.0 s).
 
-Unit test: of the 32 runs of the existing tasks with the CPU kernel, 28 give exactly the numbers of the current master (n = 0); the four others (`general_skewed.task`, `general_tau.task`: strongly skewed cell or large radius, n > 0) differ by at most 2e-15 relative.
+Unit test: of the 32 runs of the existing tasks with the CPU kernel, 28 give exactly the numbers of the current master (n = 0); the four others (`general_skewed.task`, `general_tau.task`: strongly skewed cell or large radius, n > 0) differ by less than 3e-15 relative.
 
 Timing (`outputs/timing.txt`): the CPU kernel is within 5 % of the current master for all tasks; the REF kernel is up to 12 % slower in tasks with n > 0.
