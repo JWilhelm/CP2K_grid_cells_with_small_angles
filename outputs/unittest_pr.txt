@@ -1,0 +1,149 @@
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.181734e+03   Max rel diff: 2.231548e-18   Time: 3.773719e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.181734e+03   Max rel diff: 1.065814e-18   Time: 1.528901e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.181734e+03   Max rel diff: 2.231548e-18   Time: 1.567416e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 3.505772e+00   Max rel diff: 0.000000e+00   Time: 1.682481e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 3.505772e+00   Max rel diff: 0.000000e+00   Time: 4.492793e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0000.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 3.505772e+00   Max rel diff: 0.000000e+00   Time: 3.262889e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 8.245375e-10   Max rel diff: 3.101927e-25   Time: 1.777615e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 8.245375e-10   Max rel diff: 2.067952e-25   Time: 2.591917e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 8.245375e-10   Max rel diff: 3.101927e-25   Time: 1.405180e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 5.197319e-10   Max rel diff: 1.033976e-25   Time: 1.690537e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 5.197319e-10   Max rel diff: 0.000000e+00   Time: 4.738341e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0122.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 5.197319e-10   Max rel diff: 1.033976e-25   Time: 3.468529e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 8.664842e-04   Max rel diff: 1.762479e-19   Time: 6.400049e-06 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 8.664842e-04   Max rel diff: 1.350309e-18   Time: 1.683505e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 8.664842e-04   Max rel diff: 1.762479e-19   Time: 6.339047e-06 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.579830e+00   Max rel diff: 5.079319e-15   Time: 4.396308e-06 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 1.579830e+00   Max rel diff: 0.000000e+00   Time: 3.641471e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l2200.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 1.579830e+00   Max rel diff: 5.079319e-15   Time: 3.212830e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 6.519054e+02   Max rel diff: 1.743916e-16   Time: 3.118673e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 6.519054e+02   Max rel diff: 2.210284e-16   Time: 6.044097e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 6.519054e+02   Max rel diff: 1.743916e-16   Time: 3.167801e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 8.606467e+00   Max rel diff: 6.661338e-16   Time: 1.289928e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 8.606467e+00   Max rel diff: 0.000000e+00   Time: 4.801201e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3300.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 8.606467e+00   Max rel diff: 6.661338e-16   Time: 3.436208e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.230013e+06   Max rel diff: 1.544276e-14   Time: 1.127594e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.230013e+06   Max rel diff: 2.178532e-14   Time: 2.251901e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.230013e+06   Max rel diff: 1.544276e-14   Time: 9.818794e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.957149e+02   Max rel diff: 7.186997e-15   Time: 4.297495e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 1.957149e+02   Max rel diff: 2.220419e-16   Time: 9.575393e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l3333.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 1.957149e+02   Max rel diff: 7.186997e-15   Time: 6.066076e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.337700e-05   Max rel diff: 0.000000e+00   Time: 6.413860e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.337700e-05   Max rel diff: 1.380358e-22   Time: 1.752290e-03 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Integrate Batched   Cycles: 1.000000e+00   Max value: 1.337700e-05   Max rel diff: 0.000000e+00   Time: 6.417474e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.947394e-07   Max rel diff: 2.646978e-23   Time: 7.038563e-05 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 2.947394e-07   Max rel diff: 5.293956e-23   Time: 4.177801e-04 sec
+Task: ./src/grid/sample_tasks/ortho_density_l0505.task          Collocate Batched   Cycles: 1.000000e+00   Max value: 2.947394e-07   Max rel diff: 2.646978e-23   Time: 1.946730e-04 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.349539e+00   Max rel diff: 1.890112e-16   Time: 1.098588e-05 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 2.349539e+00   Max rel diff: 2.428613e-17   Time: 1.906790e-05 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 2.349539e+00   Max rel diff: 1.890112e-16   Time: 1.174817e-05 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 4.483815e-01   Max rel diff: 2.775558e-17   Time: 4.302477e-05 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 4.483815e-01   Max rel diff: 0.000000e+00   Time: 1.266158e-03 sec
+Task: ./src/grid/sample_tasks/ortho_non_periodic.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 4.483815e-01   Max rel diff: 2.775558e-17   Time: 9.414479e-04 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 8.770995e-02   Max rel diff: 4.336809e-18   Time: 5.183788e-05 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Integrate Batched   Cycles: 1.000000e+00   Max value: 8.770995e-02   Max rel diff: 3.330669e-20   Time: 5.188910e-05 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Integrate Batched   Cycles: 1.000000e+00   Max value: 8.770995e-02   Max rel diff: 4.336809e-18   Time: 4.694099e-05 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.921986e-01   Max rel diff: 5.551115e-17   Time: 3.464986e-06 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Collocate Batched   Cycles: 1.000000e+00   Max value: 2.921986e-01   Max rel diff: 0.000000e+00   Time: 1.275912e-05 sec
+Task: ./src/grid/sample_tasks/ortho_tau.task                    Collocate Batched   Cycles: 1.000000e+00   Max value: 2.921986e-01   Max rel diff: 5.551115e-17   Time: 1.029577e-05 sec
+Task: ./src/grid/sample_tasks/general_density.task              Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 4.072098e-20   Time: 1.581432e-05 sec
+Task: ./src/grid/sample_tasks/general_density.task              Integrate Batched   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 1.344686e-16   Time: 1.818687e-05 sec
+Task: ./src/grid/sample_tasks/general_density.task              Integrate Batched   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 4.072098e-20   Time: 8.803792e-06 sec
+Task: ./src/grid/sample_tasks/general_density.task              Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 4.440892e-16   Time: 9.444077e-06 sec
+Task: ./src/grid/sample_tasks/general_density.task              Collocate Batched   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 2.775558e-16   Time: 1.835776e-05 sec
+Task: ./src/grid/sample_tasks/general_density.task              Collocate Batched   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 4.440892e-16   Time: 1.284899e-05 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.549947e+00   Max rel diff: 1.289336e-15   Time: 5.102716e-05 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Integrate Batched   Cycles: 1.000000e+00   Max value: 1.549947e+00   Max rel diff: 1.146076e-15   Time: 1.120591e-04 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Integrate Batched   Cycles: 1.000000e+00   Max value: 1.549947e+00   Max rel diff: 1.289336e-15   Time: 4.311511e-05 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 3.574332e-01   Max rel diff: 8.326673e-16   Time: 3.223820e-05 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Collocate Batched   Cycles: 1.000000e+00   Max value: 3.574332e-01   Max rel diff: 9.436896e-16   Time: 7.964019e-05 sec
+Task: ./src/grid/sample_tasks/general_tau.task                  Collocate Batched   Cycles: 1.000000e+00   Max value: 3.574332e-01   Max rel diff: 8.326673e-16   Time: 2.882304e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 4.072098e-20   Time: 6.299932e-06 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Integrate Batched   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 1.344686e-16   Time: 1.425110e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Integrate Batched   Cycles: 1.000000e+00   Max value: 2.642039e+01   Max rel diff: 4.072098e-20   Time: 8.362811e-06 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 4.440892e-16   Time: 3.335066e-06 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Collocate Batched   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 2.775558e-16   Time: 1.564389e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch0.task            Collocate Batched   Cycles: 1.000000e+00   Max value: 5.560563e-01   Max rel diff: 4.440892e-16   Time: 1.325971e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 6.361029e-04   Max rel diff: 4.119968e-18   Time: 3.130687e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 6.361029e-04   Max rel diff: 3.903128e-18   Time: 1.139818e-04 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 6.361029e-04   Max rel diff: 4.119968e-18   Time: 3.126683e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 3.690679e-03   Max rel diff: 5.117434e-17   Time: 6.472692e-05 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 3.690679e-03   Max rel diff: 5.117434e-17   Time: 9.025703e-04 sec
+Task: ./src/grid/sample_tasks/general_subpatch16.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 3.690679e-03   Max rel diff: 5.117434e-17   Time: 8.430709e-04 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.597303e+01   Max rel diff: 3.113874e-15   Time: 7.461291e-06 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Integrate Batched   Cycles: 1.000000e+00   Max value: 1.597303e+01   Max rel diff: 3.336294e-15   Time: 1.406064e-05 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Integrate Batched   Cycles: 1.000000e+00   Max value: 1.597303e+01   Max rel diff: 3.113874e-15   Time: 7.942319e-06 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 7.584822e+00   Max rel diff: 5.497475e-14   Time: 8.433126e-06 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Collocate Batched   Cycles: 1.000000e+00   Max value: 7.584822e+00   Max rel diff: 5.513005e-14   Time: 1.075817e-04 sec
+Task: ./src/grid/sample_tasks/general_overflow.task             Collocate Batched   Cycles: 1.000000e+00   Max value: 7.584822e+00   Max rel diff: 5.497475e-14   Time: 8.180318e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.637075e+02   Max rel diff: 1.736127e-16   Time: 1.535285e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Integrate Batched   Cycles: 1.000000e+00   Max value: 1.637075e+02   Max rel diff: 3.472255e-16   Time: 1.916895e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Integrate Batched   Cycles: 1.000000e+00   Max value: 1.637075e+02   Max rel diff: 1.736127e-16   Time: 1.159729e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 3.186756e+00   Max rel diff: 4.180717e-16   Time: 1.018494e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Collocate Batched   Cycles: 1.000000e+00   Max value: 3.186756e+00   Max rel diff: 2.827221e-16   Time: 1.887791e-05 sec
+Task: ./src/grid/sample_tasks/general_skewed.task               Collocate Batched   Cycles: 1.000000e+00   Max value: 3.186756e+00   Max rel diff: 4.180717e-16   Time: 1.342129e-05 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.470842e+00   Max rel diff: 1.437855e-15   Time: 1.240894e-05 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 2.470842e+00   Max rel diff: 1.437855e-15   Time: 1.657521e-05 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 2.470842e+00   Max rel diff: 1.437855e-15   Time: 1.292862e-05 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 1.536968e+00   Max rel diff: 1.589164e-15   Time: 9.274110e-06 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 1.536968e+00   Max rel diff: 1.878102e-15   Time: 1.689512e-05 sec
+Task: ./src/grid/sample_tasks/general_acute_cell.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 1.536968e+00   Max rel diff: 1.589164e-15   Time: 1.552328e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 2.637478e+04   Max rel diff: 0.000000e+00   Time: 5.848799e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Integrate Batched   Cycles: 1.000000e+00   Max value: 2.637478e+04   Max rel diff: 6.896699e-16   Time: 6.413599e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Integrate Batched   Cycles: 1.000000e+00   Max value: 2.637478e+04   Max rel diff: 0.000000e+00   Time: 3.665499e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 7.833213e+01   Max rel diff: 0.000000e+00   Time: 3.076717e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Collocate Batched   Cycles: 1.000000e+00   Max value: 7.833213e+01   Max rel diff: 0.000000e+00   Time: 3.732601e-05 sec
+Task: ./src/grid/sample_tasks/ortho_large_cube.task             Collocate Batched   Cycles: 1.000000e+00   Max value: 7.833213e+01   Max rel diff: 0.000000e+00   Time: 3.321981e-05 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Integrate PGF-CPU   Cycles: 1.000000e+00   Max value: 4.219965e+03   Max rel diff: 0.000000e+00   Time: 3.167801e-05 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 4.219965e+03   Max rel diff: 2.155218e-16   Time: 1.055389e-04 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Integrate Batched   Cycles: 1.000000e+00   Max value: 4.219965e+03   Max rel diff: 0.000000e+00   Time: 3.240909e-05 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Collocate PGF-CPU   Cycles: 1.000000e+00   Max value: 3.133285e+01   Max rel diff: 0.000000e+00   Time: 2.896367e-05 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 3.133285e+01   Max rel diff: 8.378170e-16   Time: 8.888403e-05 sec
+Task: ./src/grid/sample_tasks/general_large_cube.task           Collocate Batched   Cycles: 1.000000e+00   Max value: 3.133285e+01   Max rel diff: 0.000000e+00   Time: 3.484217e-05 sec
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GRID STATISTICS                              -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ LP    KERNEL             BACKEND                              COUNT     PERCENT
+ 0     collocate general  CPU                                     16      14.81%
+ 3     integrate general  CPU                                     16      14.81%
+ 0     collocate general  REF                                      8       7.41%
+ 3     integrate general  REF                                      8       7.41%
+ 3     collocate ortho    CPU                                      6       5.56%
+ 6     integrate ortho    CPU                                      6       5.56%
+ 0     collocate ortho    CPU                                      4       3.70%
+ 2     collocate ortho    CPU                                      4       3.70%
+ 3     integrate ortho    CPU                                      4       3.70%
+ 5     integrate ortho    CPU                                      4       3.70%
+ 3     collocate ortho    REF                                      3       2.78%
+ 6     integrate ortho    REF                                      3       2.78%
+ 0     collocate ortho    REF                                      2       1.85%
+ 2     collocate ortho    REF                                      2       1.85%
+ 3     integrate ortho    REF                                      2       1.85%
+ 5     integrate ortho    REF                                      2       1.85%
+ 6     collocate ortho    CPU                                      2       1.85%
+ 10    collocate ortho    CPU                                      2       1.85%
+ 9     integrate ortho    CPU                                      2       1.85%
+ 13    integrate ortho    CPU                                      2       1.85%
+ 2     collocate general  CPU                                      2       1.85%
+ 5     integrate general  CPU                                      2       1.85%
+ 6     collocate ortho    REF                                      1       0.93%
+ 10    collocate ortho    REF                                      1       0.93%
+ 9     integrate ortho    REF                                      1       0.93%
+ 13    integrate ortho    REF                                      1       0.93%
+ 2     collocate general  REF                                      1       0.93%
+ 5     integrate general  REF                                      1       0.93%
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                 34          10          12
+ -------------------------------------------------------------------------------
+
+All tests have passed :-)
