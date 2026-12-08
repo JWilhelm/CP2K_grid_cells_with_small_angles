@@ -2,8 +2,8 @@ Max. relative deviation from the direct sum (grid values for collocate; hab, for
 
 | angle (deg) | task | direct sum hab | master CPU | master REF | PR CPU | PR REF |
 |---|---|---|---|---|---|---|
-| 20.0 | collocate | -5.484297 | NaN/Inf (overflow flag) | NaN/Inf | 1.4e-14 | 1.3e-14 |
-| 20.0 | integrate | -5.484297 | NaN/Inf (overflow flag) | NaN/Inf (overflow flag) | 2.3e-15 | 1.1e-15 |
+| 20.0 | collocate | -5.484297 | NaN/Inf (overflow flag) | NaN/Inf | 1.4e-14 | 4.0e-14 |
+| 20.0 | integrate | -5.484297 | NaN/Inf (overflow flag) | NaN/Inf (overflow flag) | 2.3e-15 | 7.6e-15 |
 | 22.5 | collocate | -4.528391 | NaN/Inf (overflow flag) | 3.7e-15 (overflow flag) | 1.2e-14 | 1.7e-14 |
 | 22.5 | integrate | -4.528391 | NaN/Inf (overflow flag) | 3.9e-16 (overflow flag) | 3.9e-16 | 6.1e-15 |
 | 25.0 | collocate | -3.798061 | NaN/Inf (overflow flag) | 1.8e-15 | 6.1e-15 | 1.6e-14 |
